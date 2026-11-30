@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "ia": [
     {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
       "source": "MIT Technology Review",
-      "date": "2026-11-20"
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "date": "2026-11-24"
     }
   ],
   "data": [
     {
-      "title": "How to Use AI Tools to Learn Data Science Faster in 2026",
-      "url": "https://www.kdnuggets.com/how-to-use-ai-tools-to-learn-data-science-faster-in-2026",
-      "source": "KDnuggets",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "AI Math Proofs Aren't Knowledge Until Someone Explains Them",
-      "url": "https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/",
+      "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+      "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
       "source": "Towards Data Science",
-      "date": "2026-11-23"
+      "date": "2026-11-30"
     },
     {
-      "title": "How to Build Tool-Calling Local AI Agents in Python",
-      "url": "https://machinelearningmastery.com/how-to-build-tool-calling-local-ai-agents-in-python/",
+      "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+      "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+      "source": "KDnuggets",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Building an MCP Client in Python from Scratch",
+      "url": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
       "source": "Machine Learning Mastery",
-      "date": "2026-11-23"
+      "date": "2026-11-30"
     }
   ]
 }
