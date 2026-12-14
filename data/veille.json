@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "ia": [
     {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "source": "Hugging Face",
-      "date": "2026-12-07"
+      "date": "2026-12-14"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI",
-      "date": "2026-12-05"
+      "date": "2026-12-14"
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-14"
     }
   ],
   "data": [
     {
-      "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-      "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-      "source": "KDnuggets",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM",
-      "url": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
-      "source": "Machine Learning Mastery",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds",
-      "url": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
+      "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+      "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
       "source": "Towards Data Science",
-      "date": "2026-12-07"
+      "date": "2026-12-14"
+    },
+    {
+      "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+      "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+      "source": "KDnuggets",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
+      "url": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
+      "source": "Machine Learning Mastery",
+      "date": "2026-12-14"
     }
   ]
 }
