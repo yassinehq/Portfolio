@@ -163,7 +163,7 @@
 
                 <div class="watch">
                     <h3>Veille technologique</h3>
-                    <p>Je suis l'évolution de l'IA, des outils data et du développement web. Les articles ci-dessous sont mis à jour chaque semaine automatiquement (GitHub Actions + flux RSS).</p>
+                    <p>Je suis l'évolution de l'IA, des outils data et du développement web. Les articles ci-dessous sont mis à jour automatiquement : chaque semaine par GitHub Actions, et à chaque nouvel article par mon scénario Make, qui le fait résumer et noter par une IA.</p>
                     <div class="veille" id="veille">
                         <div class="veille-col">
                             <h4>Nouveautés de l'IA</h4>
@@ -172,6 +172,10 @@
                         <div class="veille-col">
                             <h4>Data &amp; machine learning</h4>
                             <ul id="veilleData"></ul>
+                        </div>
+                        <div class="veille-col veille-full">
+                            <h4>Analysés par IA (Make : RSS → Groq → Google Sheets)</h4>
+                            <ul id="veilleMake"></ul>
                         </div>
                         <p class="veille-meta muted" id="veilleMeta"></p>
                     </div>
