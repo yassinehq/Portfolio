@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "ia": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     }
   ],
   "data": [
     {
-      "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
-      "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
-      "source": "Towards Data Science",
-      "date": "2026-12-14"
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "source": "Google Research",
+      "date": "2026-12-15"
     },
     {
-      "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-      "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+      "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
       "source": "KDnuggets",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "title": "7 Context Engineering Techniques That Make AI Agents More Reliable",
-      "url": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
-      "source": "Machine Learning Mastery",
-      "date": "2026-12-14"
+      "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+      "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+      "source": "Towards Data Science",
+      "date": "2026-12-15"
     }
   ]
 }
