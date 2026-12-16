@@ -3,6 +3,8 @@ et écrit data/veille.json (lu par le site). Lancé par GitHub Actions chaque se
 
 Bibliothèque standard uniquement : pas de dépendance à installer.
 """
+import csv
+import io
 import json
 import sys
 import urllib.request
@@ -26,6 +28,11 @@ FEEDS = {
     ],
 }
 PER_CATEGORY = 3
+
+# Tableau Google Sheets rempli par le scénario Make (RSS -> IA Groq -> Sheets), publié en CSV
+SHEET_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR18Bha8hGrHX0F0UntwADJm8nkYN-834rTULV2A-IVUzg-qlaVhegLb1Xj99vm4PeDmwqDwEfadYZG/pub?output=csv"
+MAKE_COUNT = 6
+SOURCES = {"cnil.fr": "CNIL", "technologyreview.com": "MIT Technology Review", "kdnuggets.com": "KDnuggets"}
 UA = "Mozilla/5.0 (compatible; portfolio-veille/1.0; +https://yassinehq.github.io/portfolio/)"
 ATOM = "{http://www.w3.org/2005/Atom}"
 
@@ -97,20 +104,56 @@ def collect(category):
     return [{**i, "date": i["date"].date().isoformat()} for i in picked]
 
 
+def source_of(url):
+    for domain, name in SOURCES.items():
+        if domain in url:
+            return name
+    return "Web"
+
+
+def collect_make():
+    """Derniers articles analysés par l'IA dans le scénario Make (lus depuis le tableau publié)."""
+    try:
+        text = fetch(SHEET_CSV).decode("utf-8")
+    except Exception as e:  # tableau inaccessible : on garde la liste précédente
+        print(f"  Tableau Make : ignoré ({e})", file=sys.stderr)
+        return []
+    rows = csv.DictReader(io.StringIO(text))
+    items = []
+    for row in rows:
+        row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}  # en-têtes avec espaces
+        title, url = row.get("Titre", ""), row.get("Lien", "")
+        if not (title and url):
+            continue
+        date = parse_date(row.get("Date", "")) or datetime.now(timezone.utc)
+        items.append({
+            "title": title,
+            "url": url,
+            "source": source_of(url),
+            "date": date,
+            "analyse": row.get("Analyse IA", "").replace("**", ""),
+        })
+    items.sort(key=lambda i: i["date"], reverse=True)
+    print(f"  Tableau Make : {len(items)} article(s) analysé(s)")
+    return [{**i, "date": i["date"].date().isoformat()} for i in items[:MAKE_COUNT]]
+
+
 def main():
     out_path = Path(__file__).resolve().parent.parent / "data" / "veille.json"
     previous = {}
     if out_path.exists():
         previous = json.loads(out_path.read_text(encoding="utf-8"))
-    data = {"updated": datetime.now(timezone.utc).date().isoformat(), "ia": [], "data": []}
+    data = {"updated": datetime.now(timezone.utc).date().isoformat(), "ia": [], "data": [], "make": []}
     for cat in ("ia", "data"):
         print(f"[{cat}]")
         picked = collect(cat)
         # si tout a échoué, on garde la liste précédente plutôt que de vider la page
         data[cat] = picked or previous.get(cat, [])
+    print("[make]")
+    data["make"] = collect_make() or previous.get("make", [])
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"écrit {out_path} ({len(data['ia'])} IA, {len(data['data'])} data/ML)")
+    print(f"écrit {out_path} ({len(data['ia'])} IA, {len(data['data'])} data/ML, {len(data['make'])} analysés par IA)")
 
 
 if __name__ == "__main__":
