@@ -211,14 +211,23 @@ addEventListener('keydown', e => {
             ? items.map(a => `<li><a href="${a.url}" target="_blank" rel="noopener"><span class="v-title">${a.title}</span><span class="v-meta">${a.source} · ${fmt(a.date)}</span></a></li>`).join('')
             : '<li class="empty">Articles indisponibles pour le moment.</li>';
     };
+    const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fillMake = items => {
+        const ul = document.getElementById('veilleMake');
+        if (!ul) return;
+        ul.innerHTML = items.length
+            ? items.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener"><span class="v-title">${esc(a.title)}</span><span class="v-meta">${esc(a.source)} · ${fmt(a.date)}</span><span class="v-analyse">${esc(a.analyse)}</span></a></li>`).join('')
+            : '<li class="empty">Aucun article analysé pour le moment.</li>';
+    };
     try {
         const res = await fetch('data/veille.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error(res.status);
         const data = await res.json();
         fill('veilleIa', data.ia || []);
         fill('veilleData', data.data || []);
+        fillMake(data.make || []);
         document.getElementById('veilleMeta').textContent = data.updated ? `Mis à jour le ${fmt(data.updated)}.` : '';
     } catch (e) {
-        fill('veilleIa', []); fill('veilleData', []);
+        fill('veilleIa', []); fill('veilleData', []); fillMake([]);
     }
 })();
