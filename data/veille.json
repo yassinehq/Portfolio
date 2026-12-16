@@ -63,25 +63,25 @@
       "analyse": "Lancée par la CNIL, l'application FantomApp célèbre son premier anniversaire avec 81 000 téléchargements, s'affirmant comme un outil pédagogique pour sensibiliser les jeunes à la protection de leurs données. Son déploiement se poursuit currently en Europe avec un bilan jugé encourageant.\n\nDomaine de veille : Protection des données personnelles et éducation numérique\nMots-clés : CNIL, FantomApp, Vie privée\nIndicateur de performance : 7/10\nJustification : L'indicateur est bon car l'initiative est portée par une autorité de référence (CNIL) et présente des métriques d'adoption concrètes (81 000 téléchargements), ce qui en fait un sujet pertinent pour la veille technologique et réglementaire, bien que l'impact à long terme reste à confirmer."
     },
     {
-      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-      "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-      "source": "KDnuggets",
-      "date": "2026-12-15",
-      "analyse": "L'article présente trois modèles distincts de valeurs sentinelles en Python pour résoudre l'ambiguïté des valeurs vides. Ces stratégies sont illustrées par des exemples simples et faciles à suivre.\n\nDomaine de veille : Développement logiciel / Qualité du code\nMots-clés : Python, Sentinel values, Bonnes pratiques\n\nIndicateur de performance : 6/10\nJustification : Bien que le sujet soit pertinent pour la robustesse du code Python, le contenu fournit ne donne pas d'information technique approfondie ni de mesure de qualité des solutions, ce qui limite sa valeur ajoutée pour une veille stratégique."
-    },
-    {
-      "title": "Rapport social unique",
-      "url": "https://www.cnil.fr/fr/rapport-social-unique",
+      "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+      "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
       "source": "CNIL",
-      "date": "2026-12-15",
-      "analyse": "Le rapport social unique de la CNIL compile les informations clés relatives à l'emploi, la formation, les salaires et l'égalité professionnelle. Ce document synthétise les données essentielles sur la politique sociale de l'institution.\n\nDomaine de veille : Secteur public / Gouvernance\nMots-clés : CNIL, Emploi, Égalité professionnelle\n\nIndicateur de performance : 3/10\nJustification : Le texte est une simple définition générique sans apport factuel, donnée chiffrée ou information nouvelle exploitable pour une veille technologique ou stratégique."
+      "date": "2026-12-16",
+      "analyse": "Lancée par la CNIL, l’application FantomApp célèbre son premier anniversaire avec 81 000 téléchargements qui témoignent de sa pertinence en tant qu’outil pédagogique pour la protection de la vie privée des jeunes sur les réseaux sociaux. L’application poursuit désormais son déploiement au niveau européen, consolidant son rôle dans la sensibilisation aux enjeux du numérique responsable.\n\nDomaine de veille : Vie privée et Éducation aux médias / Veille juridique et citoyenne\nMots-clés : CNIL, Protections des données, Réseaux sociaux\nIndicateur de performance : 8/10\nJustification : Le score est élevé car l'initiative est portée par une autorité de référence (CNIL), cible une population spécifique importante pour les développeurs (jeunes) et présente des métriques de succès concrètes (téléchargements, expansion européenne), offrant une opportunité de veille sur les bonnes pratiques de sensibilisation digitale."
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-15",
-      "analyse": "L'article souligne que si les robots excellent désormais dans la planification grâce à l'IA, leur exécution physique reste limitée par l'imitation humaine, qui ne permet pas d'acquérir la vitesse ni la robustesse face aux erreurs. L'auteur argue que le renforcement d'apprentissage en simulation est la seule voie pour entraîner les robots à gérer les contacts physiques et à récupérer des échecs, surpassant ainsi les limites de la déemonstration.\n\nDomaine de veille : Robotique et Intelligence Artificielle\n\nMots-clés :\n1. Renforcement d'apprentissage\n2. Simulation physique\n3. Contrôle moteur\n\nIndicateur de performance : 9/10\nJustification : L'article propose une analyse experte et critique de l'état de l'art en robotique, illustrée par des données chiffrées concrètes (ex. : 98% de succès contre 80%) qui démontrent clairement la supériorité de la simulation par rapport à l'imitation, offrant ainsi une valeur ajoutée stratégique importante pour la compréhension des prochaines avancées technologiques."
+      "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+      "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+      "source": "CNIL",
+      "date": "2026-12-16",
+      "analyse": "FantomApp, développée par la CNIL, a atteint le chiffre de 81 000 téléchargements en un an, confirmant son succès comme outil pédagogique pour protéger la vie privée des jeunes sur les réseaux sociaux. Cette application continue son déploiement en Europe avec des résultats initiaux encourageants pour la sensibilisation numérique.\n\nDomaine de veille : Cybersécurité et vie privée\nMots-clés : CNIL, Protection des données, FantomApp\nIndicateur de performance : 8/10\nJustification : L'application présente une adoption significative (81 000 téléchargements) et une vocation éducative forte dans le domaine sensible de la cybersécurité, ce qui en fait un sujet pertinent pour la veille, bien qu'il s'agisse d'un outil pédagogique plutôt que d'une nouveauté technologique majeure."
+    },
+    {
+      "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+      "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+      "source": "CNIL",
+      "date": "2026-12-16",
+      "analyse": "L'application FantomApp, lancée par la CNIL, célèbre son premier anniversaire avec 81 000 téléchargements et une expansion en Europe. Elle sert d'outil pédagogique pour sensibiliser les jeunes à la protection de leur vie privée sur les réseaux sociaux.\n\nDomaine de veille : Sécurité des systèmes et éthique numérique\nMots-clés : CNIL, sensibilisation, protection des données\nIndicateur de performance : 7/10\nJustification : Le résultat est mesurable (81 000 téléchargements) et montre une adoption positive par une cible spécifique (les jeunes), ce qui valide la pertinence de l'initiative pédagogique, bien que l'impact réel sur les comportements reste à évaluer."
     }
   ]
 }
